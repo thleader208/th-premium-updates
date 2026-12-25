@@ -1,2 +1,2 @@
-4.7.5
+4.7.7
 https://github.com/thleader208/th-premium-updates/releases/latest/download/TH.PREMIUM.exe
