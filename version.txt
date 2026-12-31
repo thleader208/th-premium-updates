@@ -1,2 +1,2 @@
-5.0.19
-https://github.com/thleader208/th-premium-updates/releases/download/v5.0.19/TH.PREMIUM.v5.0.19.exe
+v5.0.21
+https://github.com/thleader208/th-premium-updates/releases/download/v5.0.19/TH.PREMIUM.v5.0.21.exe
